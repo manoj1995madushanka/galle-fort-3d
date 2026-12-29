@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+*.local
+.env*
+# The raw OpenStreetMap export carries contributor usernames; data/galle-fort.osm.json is the cleaned copy.
+/map.osm

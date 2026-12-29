@@ -1,0 +1,16 @@
+{
+  "name": "Galle Fort",
+  "origin": {
+    "lat": 6.0272,
+    "lon": 80.2169
+  },
+  "bbox": {
+    "west": 80.2128,
+    "south": 6.0228,
+    "east": 80.221,
+    "north": 6.0325
+  },
+  "axes": "+x east, -z north, 1 unit = 1 metre",
+  "attribution": "© OpenStreetMap contributors",
+  "licence": "https://www.openstreetmap.org/copyright"
+}
