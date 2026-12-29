@@ -1,6 +1,6 @@
 # Galle Fort 3D
 
-Walk Galle Fort, Sri Lanka, in the browser.
+Walk Galle Fort, Sri Lanka, in the browser: **https://manoj1995madushanka.github.io/galle-fort-3d/**
 
 ![Galle Fort from the air, with landmark names](docs/screenshot.jpg)
 
@@ -13,7 +13,7 @@ npm install
 npm run dev
 ```
 
-`npm test` runs the checks, `npm run build` makes the site in `dist/`.
+`npm test` runs the checks, `npm run build` makes the site in `dist/`. Every push to `main` is tested and published to GitHub Pages.
 
 ## What is in it
 
