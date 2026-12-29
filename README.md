@@ -44,3 +44,7 @@ Street lines, walls and building outlines are from the map. Most building height
 `data/galle-fort.osm.json` is an OpenStreetMap export with contributor names removed. `npm run world` turns it into local metres in `public/world/layout/` (+x is east, -z is north, 1 unit is 1 metre). To pull a fresh map, run `node scripts/fetch-galle-fort.mjs` with no arguments.
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the Open Database Licence.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The map data in `data/` and `public/world/` is not: it belongs to OpenStreetMap contributors and stays under the [Open Database Licence](https://opendatacommons.org/licenses/odbl/1-0/).
