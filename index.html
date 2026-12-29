@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Galle Fort in 3D: walk it before you visit</title>
+    <meta name="description" content="Walk the ramparts, streets and landmarks of Galle Fort, Sri Lanka, in your browser. A guided walk with 21 stops, a passport to stamp, and a map of places to eat, stay and shop." />
+    <meta name="theme-color" content="#0a3b43" />
+    <meta property="og:title" content="Galle Fort in 3D: walk it before you visit" />
+    <meta property="og:description" content="Walk the ramparts, streets and landmarks of Galle Fort, Sri Lanka, in your browser." />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <style>
+      html, body { margin: 0; background: #0a3b43; }
+    </style>
+  </head>
+  <body>
+    <canvas id="view" aria-label="3D view of Galle Fort"></canvas>
+    <div id="labels"></div>
+
+    <div id="hud" hidden>
+      <div class="bar">
+        <button id="b-passport" class="chip" type="button"></button>
+        <div class="tools">
+          <button id="b-time" class="tool" type="button"></button>
+          <button id="b-sound" class="tool" type="button"></button>
+          <button id="b-photo" class="tool" type="button" aria-label="Make a postcard" title="Make a postcard"></button>
+          <button id="b-settings" class="tool" type="button" aria-label="Help and settings" title="Help and settings"></button>
+        </div>
+      </div>
+      <p id="place" aria-live="polite"></p>
+      <section id="guide" aria-live="polite"></section>
+      <div id="stick" aria-hidden="true"><i></i></div>
+      <div class="moves">
+        <div id="lift" hidden>
+          <button type="button" data-lift="1" aria-label="Fly higher"></button>
+          <button type="button" data-lift="-1" aria-label="Fly lower"></button>
+        </div>
+        <button id="b-map" class="tool map" type="button"></button>
+        <div id="modes" class="segments" role="group" aria-label="How to move"></div>
+      </div>
+    </div>
+
+    <aside id="panel" role="dialog" aria-labelledby="panel-title" hidden></aside>
+
+    <div id="intro">
+      <h1>Galle Fort</h1>
+      <p class="lead">Walk the ramparts, streets and landmarks of Sri Lanka’s great sea fort, then go and see them for real.</p>
+      <div id="loading" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Loading"><i></i><span>Opening the map…</span></div>
+      <div id="start" hidden>
+        <button id="b-tour" class="primary" type="button">Start the guided walk</button>
+        <button id="b-free" class="secondary" type="button">Explore on my own</button>
+      </div>
+      <p class="credit">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a></p>
+    </div>
+    <div id="fade"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

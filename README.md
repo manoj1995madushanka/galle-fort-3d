@@ -1,6 +1,10 @@
 # Galle Fort 3D
 
-Walk Galle Fort, Sri Lanka, in the browser. The streets, buildings, ramparts, bastions and coastline come from OpenStreetMap; the stories, passport and guided walk are for people planning a visit.
+Walk Galle Fort, Sri Lanka, in the browser.
+
+![Galle Fort from the air, with landmark names](docs/screenshot.jpg)
+
+The streets, buildings, ramparts, bastions and coastline come from OpenStreetMap; the stories, passport and guided walk are for people planning a visit.
 
 ## Run it
 
@@ -10,6 +14,30 @@ npm run dev
 ```
 
 `npm test` runs the checks, `npm run build` makes the site in `dist/`.
+
+## What is in it
+
+- A guided walk of 21 stops, each with a short story, a tip and a source, and a passport to stamp.
+- Walking, running and flying, by keyboard, mouse or touch.
+- A map with sights and places to eat, stay and shop. Pick one and it walks you there.
+- Morning, midday, sunset and night, with the sun in its real direction. The clock tower shows the time in Galle.
+- Postcards made from whatever you are looking at.
+- Links straight to a place and time, such as `?at=lighthouse&time=sunset`.
+
+Everything in the 3D view and every sound is made in code. There are no models, photos or recordings to download.
+
+## How true is it?
+
+Street lines, walls and building outlines are from the map. Most building heights are missing there and are guessed, as are colours, windows and doors. The landmarks are modelled by hand and the ground is shaped by hand.
+
+## Where things are
+
+| Folder | What it does |
+| --- | --- |
+| `src/content` | The stops, their stories and the street names |
+| `src/world` | Terrain, walls, houses, landmarks, sky, sea, plants, route finding |
+| `src/play` | Moving about, the trail, passport, sound, postcards |
+| `src/ui` | Panels, map, stamps, labels, styles |
 
 ## The map
 
